@@ -8,6 +8,11 @@ I’m building an emulator-based arcade in my basement, and I want both of my fa
 
 *The original gearbox appears in amber over V2, aligned at the steering wheel. Select the image to see the full-size animation.*
 
+## Project updates
+
+- [A push-push mode switch in the steering wheel](updates/wheel-mode-switch.md)
+- [The arcade I/O controller in 3D](updates/io-controller.md)
+
 ## Making it fit the cabinet
 
 In V2 I replaced the large spur-gear pairs with timing belts and off-the-shelf pulleys. The bearings sit directly in split walls. I can remove the caps and lift the shafts and belts out together for service.
