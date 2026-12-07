@@ -4,9 +4,9 @@
 
 I’m building an emulator-based arcade in my basement, and I want both of my favorite racing games in the same cabinet. In *Pole Position*, I can spin the wheel through a full turn and keep going. In *OutRun*, I need to feel where the wheel stops, and the game needs to know how far I’ve turned from center. Changing an emulator setting only solves half that problem. My goal is to change between those systems with a mode switch and a mechanical clutch.
 
-<a href="photos/assembly-overlay.gif"><img src="photos/assembly-overlay.gif" width="840" alt="V2 with the original gearbox fading in and out in amber, aligned at the steering wheel. Open the full-size animation."></a>
+<a href="https://3dviewer.net/#model=https://raw.githubusercontent.com/ThatOneGuyDavid/arcade-steering-gearbox/main/models/steering-gearbox.glb"><img src="photos/assembly-overlay.gif" width="840" alt="V2 with the original gearbox fading in and out in amber, aligned at the steering wheel. Open the interactive 3D assembly."></a>
 
-*The original gearbox appears in amber over V2, aligned at the steering wheel. Select the image to see the full-size animation.*
+*The original gearbox appears in amber over V2, aligned at the steering wheel. Select the image to rotate and zoom the current gearbox assembly in 3D.*
 
 ## Project updates
 
